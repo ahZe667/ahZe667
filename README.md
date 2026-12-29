@@ -10,22 +10,22 @@ with BigQuery, Python, Looker, GA4 funnels and A/B test analysis.
 
 ## Professional work
 
-- [Traffic forecasting](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/professional-experience.md#wakacjepl-forecasting)
-- [Conversion models and data pipelines](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/professional-experience.md#wakacjepl-conversion)
-- [Recommendations and monitoring](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/professional-experience.md#wakacjepl-recommendations)
-- [Customer-return modelling: team participation](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/professional-experience.md#wakacjepl-customer-return)
-- [LPP e-commerce analytics](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/professional-experience.md#lpp)
+- [Traffic forecasting](https://github.com/ahZe667/projects/blob/main/case-studies/professional-experience.md#wakacjepl-forecasting)
+- [Conversion models and data pipelines](https://github.com/ahZe667/projects/blob/main/case-studies/professional-experience.md#wakacjepl-conversion)
+- [Recommendations and monitoring](https://github.com/ahZe667/projects/blob/main/case-studies/professional-experience.md#wakacjepl-recommendations)
+- [Customer-return modelling: team participation](https://github.com/ahZe667/projects/blob/main/case-studies/professional-experience.md#wakacjepl-customer-return)
+- [LPP e-commerce analytics](https://github.com/ahZe667/projects/blob/main/case-studies/professional-experience.md#lpp)
 
 These summaries describe my contribution to team projects; employer code and data remain private.
 
 ## Personal applications
 
-- [Flat Hunter](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/flat-hunter.md): listing collection, deduplication, history and a review panel with screenshots on fictional data.
-- [Deal Hunter](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/deal-hunter.md): document extraction, source traceability and offer research.
-- [ksiegowy-ai](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/document-automation.md): document parsing, reports and local OCR, with public code and an executed parser example.
-- [Playlist Recommender](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/recommendations.md): ratings, clustering and recommendation ranking in a Flask app.
-- [Career Hub](https://github.com/ahZe667/freelance-examples/blob/main/case-studies/career-hub.md): source aggregation, owner feedback and validated preference-model activation.
-- [Full portfolio](https://github.com/ahZe667/freelance-examples): professional scope, personal projects, research prototypes and additional coursework.
+- [Flat Hunter](https://github.com/ahZe667/projects/blob/main/case-studies/flat-hunter.md): listing collection, deduplication, history and a review panel with screenshots on fictional data.
+- [Deal Hunter](https://github.com/ahZe667/projects/blob/main/case-studies/deal-hunter.md): document extraction, source traceability and offer research.
+- [ksiegowy-ai](https://github.com/ahZe667/projects/blob/main/case-studies/document-automation.md): document parsing, reports and local OCR, with public code and an executed parser example.
+- [Playlist Recommender](https://github.com/ahZe667/projects/blob/main/case-studies/recommendations.md): ratings, clustering and recommendation ranking in a Flask app.
+- [Career Hub](https://github.com/ahZe667/projects/blob/main/case-studies/career-hub.md): source aggregation, owner feedback and validated preference-model activation.
+- [Full portfolio](https://github.com/ahZe667/projects): professional scope, personal projects, research prototypes and additional coursework.
 
 ## Freelance work
 
